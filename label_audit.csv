@@ -1,0 +1,75 @@
+image_id,labels_given,house_rule_label,model_suggestion,model_confidence,final_label,action,reason
+patch_0016,A=ok;B=ok;C=,ok,,,,removed,"Unusable dark frame (mean < 5, std < 3)"
+patch_0049,A=ok;B=ok;C=,ok,,,,removed,Exact pixel duplicate of gold set image
+patch_0102,A=ok;B=ok;C=,ok,,,,removed,"Unusable dark frame (mean < 5, std < 3)"
+patch_0145,A=ok;B=hole;C=,ok,,,,removed,Exact pixel duplicate of gold set image
+patch_0146,A=ok;B=ok;C=,ok,,,,removed,Exact pixel duplicate of gold set image
+patch_0158,A=ok;B=ok;C=ok,ok,,,,removed,"Unusable dark frame (mean < 5, std < 3)"
+patch_0261,A=hole;B=hole;C=hole,hole,,,,removed,Exact pixel duplicate of gold set image
+patch_0285,A=ok;B=ok;C=ok,ok,,,,removed,Exact pixel duplicate of gold set image
+patch_0446,A=stain;B=;C=stain,stain,,,,removed,Exact pixel duplicate of gold set image
+patch_0006,A=broken_end;B=slub;C=,broken_end,slub,0.8851,broken_end,kept,Reviewed by eye; house-rule label matches visual features or minor borderline ambiguity
+patch_0320,A=slub;B=;C=hole,slub,hole,0.9707,hole,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0367,A=broken_end;B=;C=stain,broken_end,stain,0.9553,stain,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0379,A=stain;B=;C=slub,stain,slub,0.9577,slub,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0341,A=broken_end;B=;C=hole,broken_end,hole,0.6748,hole,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0392,A=slub;B=;C=hole,slub,hole,0.8167,hole,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0386,A=hole;B=;C=ok,hole,ok,0.856,ok,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0377,A=hole;B=;C=broken_end,hole,broken_end,0.6043,broken_end,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0369,A=ok;B=;C=slub,ok,slub,0.9548,slub,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0325,A=ok;B=;C=hole,ok,hole,0.7359,hole,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0311,A=broken_end;B=;C=stain,broken_end,stain,0.8217,stain,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0388,A=slub;B=;C=stain,slub,stain,0.7831,stain,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0323,A=hole;B=;C=ok,hole,ok,0.7985,ok,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0396,A=slub;B=;C=stain,slub,stain,0.9442,stain,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0383,A=stain;B=;C=slub,stain,slub,0.6516,slub,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0431,A=stain;B=;C=hole,stain,hole,0.6837,stain,kept,Reviewed by eye; house-rule label matches visual features or minor borderline ambiguity
+patch_0339,A=broken_end;B=;C=stain,broken_end,stain,0.8581,stain,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0353,A=slub;B=;C=hole,slub,hole,0.7904,hole,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0360,A=broken_end;B=;C=ok,broken_end,ok,0.7992,stain,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0333,A=ok;B=;C=broken_end,ok,broken_end,0.8919,broken_end,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0313,A=hole;B=;C=ok,hole,ok,0.8308,ok,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0345,A=ok;B=;C=stain,ok,stain,0.9181,stain,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0348,A=broken_end;B=;C=ok,broken_end,ok,0.7892,ok,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0329,A=ok;B=;C=stain,ok,stain,0.9311,stain,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0355,A=slub;B=;C=ok,slub,ok,0.8339,ok,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0302,A=ok;B=;C=stain,ok,stain,0.729,stain,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0342,A=stain;B=;C=broken_end,stain,broken_end,0.9178,broken_end,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0306,A=broken_end;B=;C=stain,broken_end,stain,0.6472,stain,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0398,A=hole;B=;C=ok,hole,ok,0.8893,ok,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0338,A=stain;B=;C=broken_end,stain,slub,0.732,slub,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0128,A=slub;B=broken_end;C=,slub,broken_end,0.7971,slub,kept,Reviewed by eye; house-rule label matches visual features or minor borderline ambiguity
+patch_0363,A=broken_end;B=;C=ok,broken_end,ok,0.7521,stain,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0332,A=broken_end;B=;C=ok,broken_end,ok,0.877,ok,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0354,A=ok;B=;C=slub,ok,slub,0.9285,slub,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0373,A=broken_end;B=;C=ok,broken_end,ok,0.8145,ok,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0174,A=hole;B=stain;C=ok,hole,stain,0.7942,hole,kept,Reviewed by eye; house-rule label matches visual features or minor borderline ambiguity
+patch_0316,A=stain;B=;C=broken_end,stain,broken_end,0.8962,broken_end,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0337,A=slub;B=;C=stain,slub,ok,0.5537,stain,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0334,A=hole;B=;C=ok,hole,ok,0.8132,ok,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0382,A=slub;B=;C=ok,slub,ok,0.7336,ok,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0370,A=broken_end;B=;C=ok,broken_end,ok,0.8851,ok,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0374,A=stain;B=;C=broken_end,stain,broken_end,0.8419,broken_end,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0375,A=hole;B=;C=stain,hole,stain,0.7078,stain,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0003,A=stain;B=stain;C=,stain,broken_end,0.5605,stain,kept,Reviewed by eye; house-rule label matches visual features or minor borderline ambiguity
+patch_0364,A=ok;B=;C=slub,ok,slub,0.9052,broken_end,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0340,A=hole;B=;C=broken_end,hole,ok,0.5555,broken_end,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0391,A=hole;B=;C=slub,hole,ok,0.6952,slub,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0362,A=stain;B=;C=slub,stain,ok,0.8553,slub,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0376,A=broken_end;B=;C=hole,broken_end,hole,0.5365,hole,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0027,A=stain;B=ok;C=,stain,ok,0.7955,stain,kept,Reviewed by eye; house-rule label matches visual features or minor borderline ambiguity
+patch_0371,A=hole;B=;C=broken_end,hole,ok,0.536,broken_end,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0368,A=slub;B=;C=broken_end,slub,broken_end,0.8874,broken_end,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0275,A=hole;B=stain;C=stain,stain,hole,0.7054,stain,kept,Reviewed by eye; house-rule label matches visual features or minor borderline ambiguity
+patch_0366,A=stain;B=;C=ok,stain,ok,0.755,ok,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0361,A=slub;B=;C=broken_end,slub,broken_end,0.7036,broken_end,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0336,A=stain;B=;C=ok,stain,ok,0.801,stain,kept,Reviewed by eye; house-rule label matches visual features or minor borderline ambiguity
+patch_0390,A=slub;B=;C=hole,slub,hole,0.8197,hole,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0372,A=ok;B=;C=hole,ok,hole,0.787,hole,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0335,A=stain;B=;C=hole,stain,hole,0.7566,hole,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0318,A=slub;B=;C=ok,slub,ok,0.7733,ok,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0056,A=ok;B=stain;C=,ok,stain,0.779,ok,kept,Reviewed by eye; house-rule label matches visual features or minor borderline ambiguity
+patch_0351,A=broken_end;B=;C=ok,broken_end,ok,0.7452,ok,relabelled,Batch 8 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0314,A=broken_end;B=;C=hole,broken_end,hole,0.6748,hole,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0328,A=stain;B=;C=ok,stain,ok,0.818,ok,relabelled,Batch 7 1-row shift in Inspector A paper-sheet transcription; aligned A(+1) and re-applied house rule
+patch_0221,A=stain;B=hole;C=ok,stain,ok,0.7504,stain,kept,Reviewed by eye; house-rule label matches visual features or minor borderline ambiguity
